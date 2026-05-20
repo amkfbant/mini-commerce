@@ -1,0 +1,9 @@
+{
+  "name": "@mini-commerce/orders",
+  "version": "0.1.0",
+  "type": "module",
+  "dependencies": {
+    "@mini-commerce/contracts": "*",
+    "@mini-commerce/shared": "*"
+  }
+}
