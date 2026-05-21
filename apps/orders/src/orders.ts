@@ -28,3 +28,8 @@ export function createOrder(
 export function getOrder(id: string): Order | null {
   return STORE.find((o) => o.id === id) ?? null;
 }
+
+export function validateDiscount(rate: number): boolean {
+  // TODO: implement
+  return false;
+}
