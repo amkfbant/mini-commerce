@@ -1,3 +1,4 @@
+// Provides sample catalog product data and lookup/search helpers.
 import type {
   Product,
   ProductSearchInput,
